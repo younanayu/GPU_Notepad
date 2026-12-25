@@ -1,4 +1,2 @@
 # GPU-Notepad
-I'm a vibe coder.
-I thought Windows Notepad should be rendered entirely on the GPU.
-So I made one. 🩷
+I code with AI and aim to build a GPU-accelerated text editor using Rust, Vulkan, and AVX2, with smooth scrolling and support for editing and saving large files.
